@@ -113,6 +113,82 @@ python3 olo_agent.py tools     # list Cotlet.dev tools
 python3 olo_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Olo
+
+These are real jobs Olo users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Olo account.
+
+### Stores, hours and ordering
+
+#### Can ChatGPT or Claude turn online ordering off in Olo during a rush or closure?
+
+Yes. In the Olo Dashboard, Stores > Enable/Disable Store switches online ordering per store. With Cotlet, your agent opens the store you name, prepares the switch and notes when it should come back on. Nothing changes until you say yes.
+
+Ask your agent: "Turn off online ordering for my downtown store until 3pm and tell me when it is back on. Ask me before you save."
+
+As an API endpoint: Yes. Save the ordering-status read as an endpoint in Cotlet and call it every morning from n8n, Make or a script to see which stores have ordering off.
+
+#### Can ChatGPT or Claude set holiday and special hours in Olo for all my stores?
+
+Yes. Olo's Stores > Store Hours screen holds regular and special hours for each store. With Cotlet, your agent enters the holiday hours on every store you name and shows you the Dashboard before it saves. Nothing changes until you say yes.
+
+Ask your agent: "Set Thanksgiving hours to 10am to 3pm for all my stores and show me what the Dashboard says before saving."
+
+#### Can ChatGPT or Claude show my advance order and prep time settings in Olo?
+
+Yes. Olo keeps lead time and order throttling settings per store. With Cotlet, your agent reads them in your signed-in Dashboard and lists each store's settings and which stores accept orders more than 2 hours ahead.
+
+Ask your agent: "Show me the lead time and order throttling settings per store and which stores accept orders more than 2 hours ahead."
+
+As an API endpoint: Yes. Save the settings read as an endpoint in Cotlet and call it weekly from n8n, Make or a script to catch stores that drift.
+
+### Menu and coupons
+
+#### Can ChatGPT or Claude pull an item or modifier off the menu (86) in Olo?
+
+Yes. In Olo, Menu > Manage Menus and Store Menu Admin hold item and modifier availability. With Cotlet, your agent marks the items you name as unavailable on the stores you choose and lists the stores it changed. Nothing changes until you say yes.
+
+Ask your agent: "Mark the salmon bowl and the extra avocado modifier as unavailable on every store for today and list the stores you changed."
+
+As an API endpoint: Yes. Save the change as an endpoint in Cotlet that takes item names and stores, and call it from n8n, Make or a script when the kitchen runs out.
+
+#### Can ChatGPT or Claude create a coupon for a slow day in Olo?
+
+Yes. Olo's Coupon Manager creates coupon campaigns. With Cotlet, your agent fills in the coupon you describe, such as a single code with a percentage off orders over a set amount on one weekday, and shows you the settings. Nothing is saved until you say yes.
+
+Ask your agent: "Create a single code coupon, 15 percent off orders over 25 dollars, valid Tuesday only, and show me the settings before saving."
+
+### Orders and reports
+
+#### Can ChatGPT or Claude refund or cancel a guest order in Olo?
+
+Partly. In Olo, Orders > order number > Other Actions holds the cancel option. With Cotlet, your agent finds the order, tells you its status and prepares the cancel or refund. Cotlet does not pay, so you confirm the money step in Olo. Nothing changes until you say yes.
+
+Ask your agent: "Find order 4821 from yesterday at the Main St store, tell me its status and prepare a full refund. Do not confirm until I say yes."
+
+#### Can ChatGPT or Claude tell me why delivery orders failed in Olo?
+
+Yes. Olo's Dispatch Order Tracker shows each delivery order and its status. With Cotlet, your agent reads the last 24 hours, lists the orders that were canceled or late and what the tracker says for each.
+
+Ask your agent: "Check the Dispatch orders from the last 24 hours, list the ones that were canceled or late and what the order tracker says for each."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every evening from n8n, Make or a script to get a CSV of the day's delivery issues.
+
+#### Can ChatGPT or Claude match my Olo sales to the POS?
+
+Yes. Olo's Reports > Sales and Orders gives sales per store. With Cotlet, your agent reads last week's report for every store and compares each day with the POS totals you give it, then lists the days that differ.
+
+Ask your agent: "Pull last week's Olo sales and orders report per store and list the days where it does not match the POS tenders I give you."
+
+As an API endpoint: Yes. Save the weekly report read as an endpoint in Cotlet and call it every Monday from n8n, Make or Zapier to put the numbers next to your POS totals.
+
+### Team access
+
+#### Can ChatGPT or Claude show who can log in to my Olo Dashboard?
+
+Partly. Olo's Settings > Users lists logins with their role. With Cotlet, your agent reads that list per store. Adding or changing a login is a job to keep in your own hands, so the agent stops there and you do it in Olo.
+
+Ask your agent: "List the Olo Dashboard users per store with their role and say which accounts look unused."
+
 ## Questions from Olo users
 
 **Does Olo have an API?**
