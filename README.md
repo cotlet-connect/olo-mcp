@@ -161,7 +161,7 @@ Ask your agent: "Create a single code coupon, 15 percent off orders over 25 doll
 
 #### Can ChatGPT or Claude refund or cancel a guest order in Olo?
 
-Partly. In Olo, Orders > order number > Other Actions holds the cancel option. With Cotlet, your agent finds the order, tells you its status and prepares the cancel or refund. Cotlet does not pay, so you confirm the money step in Olo. Nothing changes until you say yes.
+Yes. In Olo, Orders > order number > Other Actions holds the cancel option. With Cotlet, your agent finds the order, tells you its status and runs the cancel or full refund in your signed-in Olo account. Nothing is refunded until you say yes to the action once. After that it runs on its own.
 
 Ask your agent: "Find order 4821 from yesterday at the Main St store, tell me its status and prepare a full refund. Do not confirm until I say yes."
 
